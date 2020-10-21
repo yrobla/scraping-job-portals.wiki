@@ -1,4 +1,4 @@
-The following repo comes with a [Makefile](../Makefile), so the execution is pretty simple. Just by executing:
+The following repo comes with a [Makefile](https://github.com/yrobla/scraping-job-portals/blob/master/Makefile), so the execution is pretty simple. Just by executing:
 `make run`
 The scraper will collect all the information from the enabled sites, and store into a .csv file
 
