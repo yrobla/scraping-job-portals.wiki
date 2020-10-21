@@ -1,4 +1,4 @@
-All the requirements of the project are collected under [requirements.txt](../requirements.txt)
+All the requirements of the project are collected under [requirements.txt](../../requirements.txt)
 In order to install those dependencies, simply execute:
 
 `pip3 install -r requirements.txt`
